@@ -1,0 +1,16 @@
+# Stage 2. Gray components and fitting
+
+Start a new asset with an empty scene. For repair, save the baseline, identify the zones to preserve and reuse verified registration. Give each worker only the next accepted-scope component, its annotated views, parent scale and shared interfaces. Keep one owner for a connected anatomical surface. Independent garments, equipment and body regions can proceed in parallel.
+
+## Construct and fit
+
+1. **Masses.** On a new or structurally disputed form, the first work order is a sparse volume study: the parent silhouette, its defining masses and their shared turns. For a head, seat the face wedge and jaw under the vault, show the cheek turning into the face and the jaw turning under toward the neck. Use flat clay and change the light in a fixed view. Compare the actual area on both sides of the break and the section against the handoff. If the turn disappears or reaches the wrong mass, change the volumes here. Build the closed shell and its sockets, ears or fine contours once that study reads correctly. Already verified masses can be reused on repairs. [Shape construction](shape-construction.md)
+2. **Compare.** Use one camera transform per registered view. Render the actual visible surface next to the original and overlay the defining contours. Inspect both endpoints, turns and the run between them. An interior cheek edge needs evidence from the two adjacent planes; the outside silhouette cannot verify it. Keep unused observations for an independent check where available.
+3. **Fit early.** Periodically place workers' current parts into the same scene without welding. Inspect axes, width and depth on both sides of each join, including hidden roots and clearance. Check the dressed and underlying body where relevant. If an interface changes, update both owners and retest the neighboring parts. [Interface diagnostics](interfaces-and-conflicts.md)
+4. **Submit.** Save the same assembled version used for renders. Inspect it from the source-matched views and orbit it to catch open backs or pinched joins. Show source, baseline if present and candidate at matching scale. Send a submitted iteration through the [review panel](iteration-panel.md). A newly observed regression reopens the affected form and its joins.
+
+## Three-angle gray review
+
+For a defining or disputed facial plane, fix the camera, gray material, exposure, fill and key height, size and power. Change only the key's horizontal direction: front and oblique from each side. Inspect the characteristic edge, its two surfaces and the shape of the cheek in the whole portrait. Compare the same side-lit view again after adding lips and lids. A change of contrast under one light can be normal; use the edge and section to distinguish it from a geometric dent. Use the same diagnostic on another component when lighting hides its form.
+
+If projection fits and form still looks wrong, isolate the cause: inspect the section, surface normals, cast shadow or pigment before changing topology. Test one source-supported correction against the strongest saved version. Continue on the open discrepancy; preserve passing contours and adjacent volumes. [Projection and lighting](projection-fit.md)

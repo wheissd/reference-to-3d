@@ -1,0 +1,1 @@
+../diagnostics/audit-shadow-coverage.py

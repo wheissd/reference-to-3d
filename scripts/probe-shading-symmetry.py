@@ -1,0 +1,1 @@
+../diagnostics/probe-shading-symmetry.py
